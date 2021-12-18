@@ -23,7 +23,7 @@ $sm:576px;
                         margin-bottom: 10px;
                     }
                 }
-            }
+            } 
             .top-info{
                 padding: 15px 0;
                 .top-icon{
@@ -99,7 +99,7 @@ $sm:576px;
             }
         }
         .custom-btn{
-            padding: .8em 1em;
+            padding: .77em 1em; 
             background-color: $secondary;
             color: $white;
             @media (max-width:$xl){
@@ -112,87 +112,45 @@ $sm:576px;
         }
     }
 }
-.home-banner{
-    height: 360px;
+#afrimvoeSlider{
+    height: 460px;
+    background-color: $white;
+    position: relative;
+    .item{
+        height: 460px; 
+        background-size: cover;
+        overflow: hidden;
+    }
+    .owl-next{
+        position: absolute;
+        top:45%;
+        padding: 15px 10px !important;
+        font-size: 18px;
+        margin:0;
+        background-color: $secondary;
+        color: $white;
+        right: 0;
+        span{
+            font-size: 22px;
+        }
+    }
+    .owl-prev{
+        position: absolute;
+        top:45%;
+        padding: 15px 10px !important;
+        font-size: 18px;
+        margin:0;
+        background-color: $secondary;
+        color: $white;
+        left: 0;
+        span{
+            font-size: 22px;
+        }
+    }
+}
+#services{
     background-color: $gray;
-    background-image: url('../img/bg.jpg');
-    background-size: cover;
-    overflow: hidden;
-    .top-widget{
-        padding:0; 
-    }
-}
-#products{
-    background-color: #f1f1f1;
-    .single-service{
-        .service-icon{
-            font-size: 32px;
-            padding:0;
-            i{
-                font-size: 32px;
-                color:$primary;
-                margin:0;
-                padding:0;
-            }
-        }
-        .service-content{
-            margin-left: 25px;
-            h4{
-                font-size: 22px;
-                margin-bottom: 15px;
-                color:$default;
-
-            }
-            p{
-                font-size: 16px;
-                line-height: 25px;
-                color: #606060;
-                margin-bottom: 0;
-                font-weight: 400;
-                max-width: 250px;
-            } 
-        }
-    }
-    .ServiceShowcase{
-        border:none;
-    }
-}
-#news-letter{
-    text-align: center;
-    background-color: $primary;
-    color: $white;
-    padding:10px;
-    margin-top:15px;
-    p{
-        display: block;
-        text-align: center;
-        margin:auto;
-        padding-bottom: 15px;
-    }
-    form{
-        .your-email{
-            width: calc(100% - 100px);
-            display: inline;
-            float: left;
-            input{
-                border: 1px solid #7c80fa;
-                width: 100%;
-                border-radius: 7px 0 0 7px;
-                height: 50px;
-            }
-        }
-        input[type="submit"]{
-            width:100px;
-            background-color: $default;
-            color: $white;
-            border-radius: 0 7px 7px 0;
-            display: inline;
-            height: 50px;
-            &:hover{
-                background-color: darken($default, 10%);
-            }
-        }
-    }
+    padding:0 25px;
 }
 #wrapper-footer{
     background-color: darken($black, 15%);

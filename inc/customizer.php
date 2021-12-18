@@ -184,7 +184,7 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 		$wp_customize->add_setting(
 			'header_whatsapp_number',
 			array(
-				'default' => '+237699270106',
+				'default' => '+237677006444',
 				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
@@ -201,7 +201,7 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 		$wp_customize->add_setting(
 			'header_second_number',
 			array(
-				'default' => '+237675029458',
+				'default' => '+237692611063',
 				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
@@ -218,7 +218,7 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 		$wp_customize->add_setting(
 			'header_location',
 			array(
-				'default' => 'Batos, Yaoundé, BP:12809',
+				'default' => 'Nouvelle Route Nkolbisson, Carrefour Station Ola, BP: 17583 Yaoundé',
 				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
@@ -235,7 +235,7 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 		$wp_customize->add_setting(
 			'header_email',
 			array(
-				'default' => 'contact@alphafinance.cm',
+				'default' => 'contact@afrimvoe.net',
 				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
@@ -252,7 +252,7 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 		$wp_customize->add_setting(
 			'header_btn_text',
 			array(
-				'default' => 'Devenir membre fondateur',
+				'default' => 'Prendre un rendez-vous',
 				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
@@ -289,145 +289,31 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 			'description' => __( 'Cette partie permet de configurer la page d\'accueil du site' ), // Include html tags such as <p>.
 			'priority' => 160, // Mixed with top-level-section hierarchy.
 		  ) );	
-		//Section welcom part
-		$wp_customize->add_section( 'understrap_home_welcom', array(
-			'title' => __( 'Welcom section settings' ),
-			'description' => __( 'Cette partie permet de configurer la section bienvenue' ),
+		//Section Slider part
+		$wp_customize->add_section( 'understrap_home_slider', array(
+			'title' => __( 'Slider section settings' ),
+			'description' => __( 'Cette partie permet de configurer la section slider' ),
 			'panel' => 'home_page', // Not typically needed.
 			'capability' => 'edit_theme_options',
 			'theme_supports' => '', // Rarely needed.
 		  ) );	
-		//setting for title
+		//setting for shortcode
 		$wp_customize->add_setting(
-			'welcom_section_title',
-			array(
-				'default' => 'Bienvenue à Alpha Finance!',
-				'sanitize_callback' => 'sanitize_text_field',
-			)
-		);
-		$wp_customize->add_control(
-			'welcom_section_title',
-			array(
-				'label'     => __( 'Le title de la section bienvenue', 'understrap' ),
-				'section'   => 'understrap_home_welcom',
-				'type'      => 'text',
-				'priority'  => 10
-			)
-		);
-		//setting for image
-		$wp_customize->add_setting('welcom_section_image', array(
-			'transport'         => 'refresh',
-			'height'         => 325,
-		));
-		$wp_customize->add_control( new WP_Customize_Image_Control( $wp_customize, 'welcom_section_image_control', array(
-			'label'             => __('Image de la section bienvenue', 'understrap'),
-			'section'           => 'understrap_home_welcom',
-			'settings'          => 'welcom_section_image', 
-			'priority'  		=> 20   
-		)));
-		//setting for sub title
-		$wp_customize->add_setting(
-			'welcom_section_sub_title',
-			array(
-				'default' => 'Bienvenue sur le site de Alpha Finance!',
-				'sanitize_callback' => 'sanitize_text_field',
-			)
-		);
-		$wp_customize->add_control(
-			'welcom_section_sub_title',
-			array(
-				'label'     => __( 'Le sous-title de la section bienvenue', 'understrap' ),
-				'section'   => 'understrap_home_welcom',
-				'type'      => 'text',
-				'priority'  => 30
-			)
-		);
-		//setting for content
-		$wp_customize->add_setting( 'welcom_section_content',
+			'slider_section_shortcode',
 			array(
 				'default' => '',
-				'transport' => 'refresh',
-				'sanitize_callback' => 'sanitize_text_field'
-			)
-		);
-		$wp_customize->add_control( 'welcom_section_content',
-			array(
-			'label' => __( 'Le contenu' ),
-			'description' => esc_html__( 'Contenu de la section welcom' ),
-			'section' => 'understrap_home_welcom',
-			'priority' => 40, // Optional. Order priority to load the control. Default: 10
-			'type' => 'textarea',
-			'capability' => 'edit_theme_options', // Optional. Default: 'edit_theme_options'
-			'input_attrs' => array( // Optional.
-				'class' => 'my-custom-class',
-				'style' => 'border: 1px solid #999',
-				'placeholder' => __( 'Enter content...' ),
-			),
-			)
-		);
-		//Section team part
-		$wp_customize->add_section( 'understrap_home_team', array(
-			'title' => __( 'Team section settings' ),
-			'description' => __( 'Cette partie permet de configurer la section notre équipe' ),
-			'panel' => 'home_page', // Not typically needed.
-			'capability' => 'edit_theme_options',
-			'theme_supports' => '', // Rarely needed.
-		  ) );	
-		//setting for title
-		$wp_customize->add_setting(
-			'team_section_title',
-			array(
-				'default' => 'Notre équipe',
 				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
 		$wp_customize->add_control(
-			'team_section_title',
+			'slider_section_shortcode',
 			array(
-				'label'     => __( 'Le title de la section notre équipe', 'understrap' ),
-				'section'   => 'understrap_home_team',
+				'label'     => __( 'Le code court du contenu de la section slider', 'understrap' ),
+				'section'   => 'understrap_home_slider',
 				'type'      => 'text',
 				'priority'  => 10
 			)
 		);
-		//setting for image
-		$wp_customize->add_setting('team_section_image', array(
-			'transport'         => 'refresh',
-			'height'         => 325,
-		));
-		$wp_customize->add_control( new WP_Customize_Image_Control( $wp_customize, 'team_section_image_control', array(
-			'label'             => __('Image de la section notre équipe', 'understrap'),
-			'section'           => 'understrap_home_team',
-			'settings'          => 'team_section_image', 
-			'priority'  		=> 20   
-		)));
-		
-		//Section team part
-		$wp_customize->add_section( 'understrap_home_newsletter', array(
-			'title' => __( 'NewsLetter section settings' ),
-			'description' => __( 'Cette partie permet de configurer la section newsletter' ),
-			'panel' => 'home_page', // Not typically needed.
-			'capability' => 'edit_theme_options',
-			'theme_supports' => '', // Rarely needed.
-		  ) );	
-		//setting for title
-		$wp_customize->add_setting(
-			'newsletter_section_title',
-			array(
-				'default' => 'Abonnez-vous au information de ALPHA FINANCE COOP en introduisant votre email dans le champ ci-dessous, puis cliquez sur "s\'abonner"',
-				'sanitize_callback' => 'sanitize_text_field',
-			)
-		);
-		$wp_customize->add_control(
-			'newsletter_section_title',
-			array(
-				'label'     => __( 'Le title de la section newsletter', 'understrap' ),
-				'section'   => 'understrap_home_newsletter',
-				'type'      => 'text',
-				'priority'  => 10
-			)
-		);
-		
 		//Section services part
 		$wp_customize->add_section( 'understrap_home_service', array(
 			'title' => __( 'Services section settings' ),
@@ -440,7 +326,7 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 		$wp_customize->add_setting(
 			'service_section_title',
 			array(
-				'default' => 'Nos produits & services',
+				'default' => 'Nos services',
 				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
@@ -457,7 +343,7 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 		$wp_customize->add_setting(
 			'service_section_shortcode',
 			array(
-				'default' => 'SSW id=66',
+				'default' => '',
 				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
@@ -470,6 +356,92 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 				'priority'  => 10
 			)
 		);
+		//Section team part
+		$wp_customize->add_section( 'understrap_home_team', array(
+			'title' => __( 'Team section settings' ),
+			'description' => __( 'Cette partie permet de configurer la section notre équipe' ),
+			'panel' => 'home_page', // Not typically needed.
+			'capability' => 'edit_theme_options',
+			'theme_supports' => '', // Rarely needed.
+		  ) );	
+		//setting for title
+		$wp_customize->add_setting(
+			'team_section_title',
+			array(
+				'default' => 'Nos spécialistes',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'team_section_title',
+			array(
+				'label'     => __( 'Le title de la section notre équipe', 'understrap' ),
+				'section'   => 'understrap_home_team',
+				'type'      => 'text',
+				'priority'  => 10
+			)
+		);
+		//setting for shortcode
+		$wp_customize->add_setting(
+			'team_section_shortcode',
+			array(
+				'default' => '',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'team_section_shortcode',
+			array(
+				'label'     => __( 'Le code court du contenu de la section notre équipe', 'understrap' ),
+				'section'   => 'understrap_home_team',
+				'type'      => 'text',
+				'priority'  => 10
+			)
+		);
+		
+		//Section Partenaire part
+		$wp_customize->add_section( 'understrap_home_partner', array(
+			'title' => __( 'partner section settings' ),
+			'description' => __( 'Cette partie permet de configurer la section partner' ),
+			'panel' => 'home_page', // Not typically needed.
+			'capability' => 'edit_theme_options',
+			'theme_supports' => '', // Rarely needed.
+		  ) );	
+		//setting for title
+		$wp_customize->add_setting(
+			'partner_section_title',
+			array(
+				'default' => 'Nos partenaires',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'partner_section_title',
+			array(
+				'label'     => __( 'Le title de la section partner', 'understrap' ),
+				'section'   => 'understrap_home_partner',
+				'type'      => 'text',
+				'priority'  => 10
+			)
+		);
+		//setting for shortcode
+		$wp_customize->add_setting(
+			'partner_section_shortcode',
+			array(
+				'default' => '',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'partner_section_shortcode',
+			array(
+				'label'     => __( 'Le code court du contenu de la section partenaires', 'understrap' ),
+				'section'   => 'understrap_home_partner',
+				'type'      => 'text',
+				'priority'  => 10
+			)
+		);
+		
 		/*$wp_customize->add_setting(
 			'understrap_slider',
 			array(
