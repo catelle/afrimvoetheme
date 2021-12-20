@@ -398,6 +398,49 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 				'priority'  => 10
 			)
 		);
+
+		//Section Last Posts part
+		$wp_customize->add_section( 'understrap_home_last_posts', array(
+			'title' => __( 'Lastest Posts section settings' ),
+			'description' => __( 'Cette partie permet de configurer la section actualités récentes' ),
+			'panel' => 'home_page', // Not typically needed.
+			'capability' => 'edit_theme_options',
+			'theme_supports' => '', // Rarely needed.
+		  ) );	
+		//setting for title
+		$wp_customize->add_setting(
+			'last_posts_section_title',
+			array(
+				'default' => 'Actualités récentes',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'last_posts_section_title',
+			array(
+				'label'     => __( 'Le title de la section actualités récentes', 'understrap' ),
+				'section'   => 'understrap_home_last_posts',
+				'type'      => 'text',
+				'priority'  => 10
+			)
+		);
+		//setting for shortcode
+		$wp_customize->add_setting(
+			'last_posts_section_shortcode',
+			array(
+				'default' => '',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'last_posts_section_shortcode',
+			array(
+				'label'     => __( 'Le code court du contenu de la section actualités récentes', 'understrap' ),
+				'section'   => 'understrap_home_last_posts',
+				'type'      => 'text',
+				'priority'  => 10
+			)
+		);
 		
 		//Section Partenaire part
 		$wp_customize->add_section( 'understrap_home_partner', array(

@@ -16,4 +16,77 @@
         nav: true,
         dots: false,
     }); 
+    $('#notre-equipe .owl-carousel').owlCarousel({
+        items:5,
+        loop:true,
+        margin:15,
+        autoplay:true,
+        autoplayTimeout:5000,
+        autoplayHoverPause:true,
+        nav: false,
+        responsive:{
+            0:{
+                items:1,
+                nav:false
+            },
+            640:{
+                items:2,
+                nav:false
+            },
+            768:{
+                items:3,
+                nav:false
+            },
+            1024:{
+                items:4,
+                nav:false
+            }
+        }
+    });
+    $('#actualites_recentes .owl-carousel').owlCarousel({
+        items:3,
+        loop:true,
+        margin:15,
+        autoplay:true,
+        autoplayTimeout:5000,
+        autoplayHoverPause:true,
+        nav: true,
+        responsive:{
+            0:{
+                items:1,
+                nav:true
+            },
+            640:{
+                items:1,
+                nav:true
+            },
+            768:{
+                items:2,
+                nav:true
+            }
+        }
+    });
+    $('#partenaires .owl-carousel').owlCarousel({
+        items:5,
+        loop:true,
+        margin:15,
+        autoplay:true,
+        autoplayTimeout:2000,
+        autoplayHoverPause:true,
+        nav: false,
+        responsive:{
+            0:{
+                items:1,
+                nav:false
+            },
+            640:{
+                items:3,
+                nav:false
+            },
+            768:{
+                items:5,
+                nav:false
+            }
+        }
+    });
 } )( jQuery );

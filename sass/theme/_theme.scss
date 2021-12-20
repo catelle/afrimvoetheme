@@ -120,6 +120,7 @@ $sm:576px;
         height: 460px; 
         background-size: cover;
         overflow: hidden;
+        background-position: center;
     }
     .owl-next{
         position: absolute;
@@ -148,9 +149,184 @@ $sm:576px;
         }
     }
 }
+h2.title{
+    color:$primary;
+    text-align: center;
+    span{
+        border-bottom: 2px solid $secondary;
+    }
+}
 #services{
     background-color: $gray;
     padding:0 25px;
+    .service-wrap{
+        background-color: $white;
+        padding: 2rem;
+        text-align: center;
+        position:relative;
+        height: 100%;
+        --tw-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+        .icon{
+            display: block;
+            border-radius: 50%;
+            height: 7rem;
+            width: 7rem;
+            line-height: 7rem;
+            text-align: center;
+            background-color: $primary;
+            vertical-align: middle;
+            margin: 0 auto 15px;
+            i{
+                font-size: 40px;
+                color: $white;
+            }
+        }
+        &:hover{
+            background-color: darken($primary, 10%);
+            h3{
+                color:$white;
+            }
+            p{
+                color:$white;
+            }
+        }
+        h3{
+            font-size: 18px;
+            color:$black;
+            text-align: center;
+            font-weight: 600;
+        }
+        p{
+            font-size: 14px;
+            color:$black;
+            text-align: center;
+        }
+        .service-bar{
+            position: absolute;
+            top: 0px;
+            left: 50%;
+            height: 2rem;
+            width: 1px;
+            --tw-bg-opacity: 1;
+            background-color: rgba(212, 212, 212, var(--tw-bg-opacity));
+        }
+
+    }
+}
+#notre-equipe{
+    .card-specialist-picture{
+        background-size: cover;
+        overflow: hidden;
+        background-position: center;
+        height: 20rem;
+    }
+    .card-specialist-details{
+        padding: 1.25rem;
+        background-color: $gray;
+        .card-specialist-post{
+            border-bottom: 1px solid darken($gray, 15%);
+        }
+        .card-specialist-name{
+            font-weight: 600;
+        }
+    }
+    position: relative;
+    .owl-next{
+        position: absolute;
+        top:45%;
+        padding: 15px 10px !important;
+        font-size: 18px;
+        margin:0;
+        background-color: $secondary;
+        color: $white;
+        right: 0;
+        span{
+            font-size: 22px;
+        }
+    }
+    .owl-prev{
+        position: absolute;
+        top:45%;
+        padding: 15px 10px !important;
+        font-size: 18px;
+        margin:0;
+        background-color: $secondary;
+        color: $white;
+        left: 0;
+        span{
+            font-size: 22px;
+        }
+    }
+}
+#actualites_recentes{
+    background-color: $gray;
+    position: relative;
+    .owl-next{
+        position: absolute;
+        top:45%;
+        padding: 15px 10px !important;
+        font-size: 18px;
+        margin:0;
+        background-color: $secondary;
+        color: $white;
+        right: 0;
+        span{
+            font-size: 22px;
+        }
+    }
+    .owl-prev{
+        position: absolute;
+        top:45%;
+        padding: 15px 10px !important;
+        font-size: 18px;
+        margin:0;
+        background-color: $secondary;
+        color: $white;
+        left: 0;
+        span{
+            font-size: 22px;
+        }
+    }
+    .card-blog-picture{
+        background-size: cover;
+        overflow: hidden;
+        background-position: center;
+        height: 20rem;
+    }
+    .card-blog-details{
+        padding: 1.25rem;
+        background-color: $white;
+        .card-blog-title{
+            font-weight: 600;
+        }
+        .card-blog-desc{
+            p{
+                display: none;
+            }
+        }
+    }
+    .card-blog-infos{
+        margin-bottom: 1.25rem;
+    }
+    svg{
+        height: 16px;
+        width: 16px;
+        color:$primary;
+    }
+
+}
+#partenaires{
+    .logo{
+        padding: 0.5rem;
+        height: 10rem;
+        width:auto;
+        border:1px solid lighten($black, 60%);
+        img{
+            height: 100%;
+            max-width: 100%;
+        }
+    }
 }
 #wrapper-footer{
     background-color: darken($black, 15%);
