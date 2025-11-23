@@ -8170,7 +8170,7 @@
     dots: false
   });
   $('#notre-equipe .owl-carousel').owlCarousel({
-    items: 5,
+    items: 3,
     loop: true,
     margin: 15,
     autoplay: true,
@@ -8182,15 +8182,15 @@
         items: 1,
         nav: false
       },
-      640: {
+      576: {
         items: 2,
         nav: false
       },
-      768: {
+      992: {
         items: 3,
         nav: false
       },
-      1024: {
+      1440: {
         items: 4,
         nav: false
       }

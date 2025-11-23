@@ -180,6 +180,57 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 				'priority'  => 20
 			)
 		);
+		//open days
+		$wp_customize->add_setting(
+			'header_open_days',
+			array(
+				'default' => 'Lundi à Vendredi',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'header_open_days',
+			array(
+				'label'     => __( 'Les jours ouverts', 'understrap' ),
+				'section'   => 'title_tagline',
+				'type'      => 'text',
+				'priority'  => 20
+			)
+		);
+		//open hours
+		$wp_customize->add_setting(
+			'header_open_hours',
+			array(
+				'default' => '7h30 à 20h30',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'header_open_hours',
+			array(
+				'label'     => __( 'Les heures ouvertes', 'understrap' ),
+				'section'   => 'title_tagline',
+				'type'      => 'text',
+				'priority'  => 20
+			)
+		);
+		//Phone title
+		$wp_customize->add_setting(
+			'header_phone_title',
+			array(
+				'default' => 'Appelez-nous',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'header_phone_title',
+			array(
+				'label'     => __( 'Titre bloc téls', 'understrap' ),
+				'section'   => 'title_tagline',
+				'type'      => 'text',
+				'priority'  => 20
+			)
+		);
 		//whatsapp number
 		$wp_customize->add_setting(
 			'header_whatsapp_number',
@@ -209,6 +260,23 @@ if ( ! function_exists( 'understrap_theme_customize_register' ) ) {
 			'header_second_number',
 			array(
 				'label'     => __( 'Seconde numéro', 'understrap' ),
+				'section'   => 'title_tagline',
+				'type'      => 'text',
+				'priority'  => 20
+			)
+		);
+		//location title
+		$wp_customize->add_setting(
+			'header_location_title',
+			array(
+				'default' => 'Localisation',
+				'sanitize_callback' => 'sanitize_text_field',
+			)
+		);
+		$wp_customize->add_control(
+			'header_location_title',
+			array(
+				'label'     => __( 'Titre bloc localisation', 'understrap' ),
 				'section'   => 'title_tagline',
 				'type'      => 'text',
 				'priority'  => 20

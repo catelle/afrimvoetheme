@@ -46,25 +46,25 @@ $container = get_theme_mod( 'understrap_container_type' );
 					</div>
 					<div class="col-xl-9 col-lg-9 col-md-9 col-sm-8 hidden-sm-down">
 						<div class="row top-info">
-							<div class="col-md-4">
+							<div id="info-hours" class="col-12 col-sm-auto">
 								<div class="top-icon"><i class="far fa-clock"></i></div>
 								<div class="top-info-details">
-									<span class="title">Lundi à Vendredi</span>
-									<span class="content">7h30 à 20h30</span>
+									<span class="title"><?php echo get_theme_mod( 'header_open_days', 'Lundi à Vendredi' ); ?></span>
+									<span class="content"><?php echo get_theme_mod( 'header_open_days', '7h30 à 20h30' ); ?></span>
 								</div>
 							</div>
-							<div class="col-md-4">
+							<div id="info-tel" class="col-12 col-sm-auto">
 								<div class="top-icon"><i class="fas fa-phone-volume"></i></div>
 								<div class="top-info-details">
-									<span class="title">Appelez-nous</span>
+									<span class="title"><?php echo get_theme_mod( 'header_phone_title', 'Appelez-nous' ); ?></span>
 									<a class="content" href="tel:<?php echo get_theme_mod( 'header_second_number', '+237692611063' ); ?>" class="phone d-inline px-1"><?php echo get_theme_mod( 'header_second_number', '+237692611063' ); ?></a>
 									<a class="content" href="tel:<?php echo get_theme_mod( 'header_whatsapp_number', '+237677006444' ); ?>" class="phone d-inline px-1"><?php echo get_theme_mod( 'header_whatsapp_number', '+237677006444' ); ?></a>
 								</div>
 							</div>
-							<div class="col-md-4">
+							<div id="info-location" class="col-12 col-sm-auto">
 								<div class="top-icon"><i class="fas fa-map-marker-alt"></i></div>
 								<div class="top-info-details">
-									<span class="title">Localisation</span>
+									<span class="title"><?php echo get_theme_mod( 'header_location_title', 'Localisation' ); ?></span>
 									<span class="content"><?php echo get_theme_mod( 'header_location', 'Yaoundé, Nouvelle route Nkolbisson, Carrefour Station Ola' ); ?></span>
 								</div>
 							</div>
@@ -83,10 +83,15 @@ $container = get_theme_mod( 'understrap_container_type' );
 		<?php endif; ?>
 			<!-- end custom logo -->
 			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="<?php esc_attr_e( 'Toggle navigation', 'understrap' ); ?>">
-				<span class="navbar-toggler-icon"></span>
+				<div class="bar-container">
+					<div class="navbar-icon-bar"></div>
+					<div class="navbar-icon-bar"></div>
+					<div class="navbar-icon-bar"></div>
+				</div>
+				<p class="menu-title">Menu</p>
 			</button>
 			<!-- The WordPress Menu goes here -->
-			<div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+			<div class="collapse navbar-collapse" id="navbarNavDropdown">
 			<?php
 			wp_nav_menu(
 				array(
@@ -109,3 +114,9 @@ $container = get_theme_mod( 'understrap_container_type' );
 
 		</nav><!-- .site-navigation -->
 	</div><!-- #wrapper-navbar end -->
+<?php if (!is_front_page()){
+	if ( function_exists('yoast_breadcrumb') ) {
+		yoast_breadcrumb( '<div class="container"><p id="breadcrumbs" class="text-right px-5 py-2 mt-2 mb-0 bg-light">','</p></div>' );
+	}
+}
+?>

@@ -52,6 +52,11 @@ $sm:576px;
                         }
                     }
                 }
+                @media (max-width:1200px){
+                    #info-hours{
+                        display: none;
+                    }
+                }
             }
         }   
     }
@@ -71,6 +76,10 @@ $sm:576px;
                     @media (max-width:$xl){
                         font-size: 15px;
                         padding: .6em .8em;
+                    }
+                    @media (max-width:1200px){
+                        font-size: 15px;
+                        padding: .6em .6em;
                     }
                     &:hover{
                         background-color: $secondary;
@@ -105,9 +114,39 @@ $sm:576px;
             @media (max-width:$xl){
                 padding: .6em .8em;
             }
+            @media (max-width:$lg){
+                display: block;
+                margin-top: 30px !important;
+                margin-bottom: 30px !important;
+                text-align: center;
+            }
             &:hover{
                 text-decoration: none;
                 background-color: $default;
+            }
+        }
+        .navbar-toggler{
+            width: 120px;
+            height: 40px;
+            padding: 2px 0;
+            .bar-container{
+                width: 30px;
+                height: 100%;
+                float: left;
+                .navbar-icon-bar{
+                    background-color: $primary;
+                    height: 3px;
+                    width: 100%;
+                    border-radius: 2px;
+                    margin: 6px;
+                } 
+            }
+            .menu-title{
+                width:calc(100% - 30px);
+                float: right;
+                color: $primary;
+                font-size: 25px;
+                padding-top: 2px;
             }
         }
     }
@@ -156,9 +195,11 @@ h2.title{
         border-bottom: 2px solid $secondary;
     }
 }
-#services{
+#services-container{
     background-color: $gray;
     padding:0 25px;
+}
+#services{
     .service-wrap{
         background-color: $white;
         padding: 2rem;
@@ -212,6 +253,15 @@ h2.title{
             background-color: rgba(212, 212, 212, var(--tw-bg-opacity));
         }
 
+    }
+}
+#main{
+    #services{
+        .service{
+            .service-wrap{
+                border: 1px solid $gray;
+            }
+        }
     }
 }
 #notre-equipe{
@@ -325,6 +375,8 @@ h2.title{
         img{
             height: 100%;
             max-width: 100%;
+            display: block;
+            margin: 0 auto;
         }
     }
 }
@@ -406,4 +458,7 @@ h2.title{
             }
         }
     }
+}
+.wrapper {
+    padding: 10px 0 30px;
 }
